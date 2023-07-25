@@ -1,1 +1,1 @@
-To be written
+Please check the Goals listed in the [KeySmith Android Project](https://github.com/techrail/keysmith-android/wiki/Goal-of-the-Project). The goals remain the same for the iOS project as well.
